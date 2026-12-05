@@ -1,1 +1,1 @@
-sync-sample v1
+sync-sample v2

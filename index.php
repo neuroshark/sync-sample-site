@@ -1,2 +1,2 @@
 <?php
-echo "<h1>sync-sample v1</h1>";
+echo "<h1>sync-sample v2</h1>";

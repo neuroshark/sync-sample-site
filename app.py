@@ -5,4 +5,4 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "<h1>sync-sample v1</h1>"
+    return "<h1>sync-sample v2</h1>"
